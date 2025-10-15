@@ -17,7 +17,7 @@ git init
 git add nome-do-aequivo
 ~~~~
 
-#### git commit 
+#### git commit
 -Comando para criar ponto de versão no arquivo.
 
 ~~~~bash
@@ -28,6 +28,6 @@ git commit -m "primeiro commit"
 - Comando para configurar responsálvel pelas alterações.
 
 ~~~~bash
-git config user.name "nome-do-usuario"
-git config user.email "usuario@email.com"
+git config user.name "seu nome"
+git config user.email "seunome@email.com"
 ~~~~
